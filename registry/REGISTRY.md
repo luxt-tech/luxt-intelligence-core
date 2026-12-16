@@ -1,6 +1,6 @@
 # Registry
 
-Reviewed 2026-12-15. See [how we vet](../docs/VETTING.md) for what each status means.
+Updated 2026-12-16; most entries were reviewed on 2026-12-15. See [how we vet](../docs/VETTING.md) for what each status means.
 
 | Project | What it does | Type | Licence | Commit | Review | Status | Note |
 |---|---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Reviewed 2026-12-15. See [how we vet](../docs/VETTING.md) for what each status m
 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Dependency and container scanning | Standalone app | Apache-2.0 | `70629ab3e8` | metadata-only | under-review |  |
 | [browserbase/stagehand](https://github.com/browserbase/stagehand) | AI browser automation | Development framework | MIT | `f6b3067490` | metadata-only | under-review |  |
 | [calcom/cal.com](https://github.com/calcom/cal.com) | Scheduling | Standalone app | MIT | `ae027bb70e` | metadata-only | not-adopted |  |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Performance traces and debugging | MCP server | BSD-3-Clause | `57eb74e3c9` | metadata-only | under-review |  |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Performance traces and debugging | MCP server | BSD-3-Clause | `57eb74e3c9` | files-scanned | cleared-for-pilot | Cleared: 1.16.0 with --isolated, --no-usage-statistics and --no-performance-crux. Usage statistics are on by default |
 | [codrops](https://github.com/codrops) | Interaction and WebGL demos | Research resource | Varies per demo |  | metadata-only | reference-only |  |
 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Local image and video generation | Standalone app | GPL-3.0 | `d01a94788a` | metadata-only | under-review |  |
 | [ComposioHQ/composio](https://github.com/ComposioHQ/composio) | App connections for agents | Standalone app | MIT | `1ac8d8a66b` | metadata-only | under-review |  |
@@ -41,7 +41,7 @@ Reviewed 2026-12-15. See [how we vet](../docs/VETTING.md) for what each status m
 | [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | Social scheduling | Standalone app | AGPL-3.0 | `1a298a3f00` | metadata-only | licence-conditions | AGPL network terms |
 | [google/schema-dts](https://github.com/google/schema-dts) | Typed structured data | Development framework | Apache-2.0 | `0dc1d1f518` | metadata-only | under-review |  |
 | [googleapis/google-api-python-client](https://github.com/googleapis/google-api-python-client) | Search Console access | Development framework | Apache-2.0 | `271f4ccb45` | metadata-only | under-review |  |
-| [GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) | Page quality audits | Standalone app | Apache-2.0 | `e63b8150b0` | metadata-only | under-review |  |
+| [GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) | Page quality audits | Standalone app | Apache-2.0 | `e63b8150b0` | files-scanned | cleared-for-pilot | Cleared: 13.8.0 with --no-enable-error-reporting |
 | [gorhom/react-native-bottom-sheet](https://github.com/gorhom/react-native-bottom-sheet) | Bottom sheets | Development framework | MIT | `9bfbeb521b` | metadata-only | under-review |  |
 | [greensock/GSAP](https://github.com/greensock/GSAP) | Timeline and scroll animation engine | Development framework | GSAP Standard "no charge" (proprietary) | `5e6c35ff8e` | metadata-only | licence-conditions | Terms exclude some no-code visual animation builders |
 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | Official GSAP guidance | Skill | MIT | `aed9cfd327` | files-scanned | cleared-for-pilot | Cleared: gsap-core, gsap-scrolltrigger, gsap-react |
@@ -63,10 +63,10 @@ Reviewed 2026-12-15. See [how we vet](../docs/VETTING.md) for what each status m
 | [mautic/mautic](https://github.com/mautic/mautic) | Marketing automation | Standalone app | GPL-3.0-or-later | `36f2e1dacc` | metadata-only | under-review |  |
 | [medusajs/medusa](https://github.com/medusajs/medusa) | Commerce backend | Development framework | MIT + enterprise files | `4e362538d6` | metadata-only | under-review |  |
 | [microsoft/playwright](https://github.com/microsoft/playwright) | Browser tests | Development framework | Apache-2.0 | `bc164873ac` | metadata-only | under-review |  |
-| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Browser control for agents | MCP server | Apache-2.0 | `5b6f4fc2ab` | metadata-only | under-review |  |
+| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Browser control for agents | MCP server | Apache-2.0 | `5b6f4fc2ab` | files-scanned | cleared-for-pilot | Cleared: 0.0.87 with --isolated and test data only. Its README says it is not a security boundary |
 | [mjmlio/mjml](https://github.com/mjmlio/mjml) | Responsive email markup | Development framework | MIT | `b1483fabaf` | metadata-only | under-review |  |
 | [mobile-dev-inc/maestro](https://github.com/mobile-dev-inc/maestro) | Mobile UI tests | Standalone app | Apache-2.0 | `7c7f4bc7af` | metadata-only | under-review |  |
-| [motiondivision/motion](https://github.com/motiondivision/motion) | React UI animation | Development framework | MIT | `95c12c662d` | metadata-only | under-review |  |
+| [motiondivision/motion](https://github.com/motiondivision/motion) | React UI animation | Development framework | MIT | `95c12c662d` | files-scanned | cleared-for-pilot | Cleared: motion 15.0.3. Motion+ is a separate paid product |
 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | WebGL and WebGPU 3D | Development framework | MIT | `4cd6a8953e` | metadata-only | under-review |  |
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Trend research across social sites | Plugin | MIT | `736e2ea715` | files-scanned | not-adopted |  |
 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | Workflow automation | Standalone app | Sustainable Use License + enterprise files | `7240fb586f` | metadata-only | licence-conditions | Internal business use; see its limitations section |
@@ -84,11 +84,11 @@ Reviewed 2026-12-15. See [how we vet](../docs/VETTING.md) for what each status m
 | [pmndrs/drei](https://github.com/pmndrs/drei) | Helpers for React Three Fiber | Development framework | MIT | `cde4f6aedb` | metadata-only | under-review |  |
 | [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | Three.js for React | Development framework | MIT | `d23a8b4b64` | metadata-only | under-review |  |
 | [PostHog/posthog](https://github.com/PostHog/posthog) | Product analytics | Standalone app | MIT + ee/ enterprise licence | `91bf421c39` | metadata-only | under-review |  |
-| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | Tests for prompts and AI answers | Standalone app | MIT | `fe10634073` | metadata-only | under-review |  |
+| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | Tests for prompts and AI answers | Standalone app | MIT | `deffccab86` | files-scanned | under-review | Telemetry is on by default, and one provider can use a locally saved coding-agent login. Needs an isolated setup first |
 | [python-pillow/Pillow](https://github.com/python-pillow/Pillow) | Python imaging | Development framework | MIT-CMU (HPND) | `8e956fd5ac` | metadata-only | under-review |  |
 | [remotion-dev/claude-code-plugin](https://github.com/remotion-dev/claude-code-plugin) | Official Remotion skills | Plugin | No licence file in repo | `b584a6ad3f` | files-scanned | licence-conditions | See the Remotion licence |
 | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | Video from React code | Development framework | Remotion License (source-available) | `8a5448d245` | metadata-only | licence-conditions | Company licence needed above 3 employees |
-| [resend/react-email](https://github.com/resend/react-email) | Emails in React | Development framework | MIT | `b04d4b899f` | metadata-only | under-review |  |
+| [resend/react-email](https://github.com/resend/react-email) | Emails in React | Development framework | MIT | `82a1994c53` | files-scanned | cleared-for-pilot | Cleared: react-email 6.11.20 for rendering. Preview app not reviewed |
 | [RevenueCat/react-native-purchases](https://github.com/RevenueCat/react-native-purchases) | In-app subscriptions | Development framework | MIT | `bf2e62e9d9` | metadata-only | under-review |  |
 | [rive-app/rive-react-native](https://github.com/rive-app/rive-react-native) | Rive animation playback | Development framework | MIT | `6a7db4d5c0` | metadata-only | under-review |  |
 | [semgrep/semgrep](https://github.com/semgrep/semgrep) | Static code analysis | Standalone app | LGPL-2.1 | `b4c8eefe02` | metadata-only | under-review |  |

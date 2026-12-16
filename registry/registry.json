@@ -1,6 +1,6 @@
 {
- "version": "0.1.0",
- "reviewed": "2026-12-15",
+ "version": "0.1.1",
+ "reviewed": "2026-12-16",
  "entries": [
   {
    "name": "21st-dev/magic-mcp",
@@ -142,9 +142,9 @@
    "licence": "BSD-3-Clause",
    "commit": "57eb74e3c917bbd9965a556230a962f35d92e49a",
    "last_commit": "2026-12-15",
-   "review": "metadata-only",
-   "status": "under-review",
-   "note": ""
+   "review": "files-scanned",
+   "status": "cleared-for-pilot",
+   "note": "Cleared: 1.16.0 with --isolated, --no-usage-statistics and --no-performance-crux. Usage statistics are on by default"
   },
   {
    "name": "codrops",
@@ -454,9 +454,9 @@
    "licence": "Apache-2.0",
    "commit": "e63b8150b0ed91b8537705a72b3f2e0f6f683f9b",
    "last_commit": "2026-12-15",
-   "review": "metadata-only",
-   "status": "under-review",
-   "note": ""
+   "review": "files-scanned",
+   "status": "cleared-for-pilot",
+   "note": "Cleared: 13.8.0 with --no-enable-error-reporting"
   },
   {
    "name": "gorhom/react-native-bottom-sheet",
@@ -718,9 +718,9 @@
    "licence": "Apache-2.0",
    "commit": "5b6f4fc2ab044b3029b0910bb187e1b2f34241d7",
    "last_commit": "2026-12-15",
-   "review": "metadata-only",
-   "status": "under-review",
-   "note": ""
+   "review": "files-scanned",
+   "status": "cleared-for-pilot",
+   "note": "Cleared: 0.0.87 with --isolated and test data only. Its README says it is not a security boundary"
   },
   {
    "name": "mjmlio/mjml",
@@ -754,9 +754,9 @@
    "licence": "MIT",
    "commit": "95c12c662dafdc03a923567d930a132b33e585f4",
    "last_commit": "2026-12-15",
-   "review": "metadata-only",
-   "status": "under-review",
-   "note": ""
+   "review": "files-scanned",
+   "status": "cleared-for-pilot",
+   "note": "Cleared: motion 15.0.3. Motion+ is a separate paid product"
   },
   {
    "name": "mrdoob/three.js",
@@ -968,11 +968,11 @@
    "type": "Standalone app",
    "capability": "Tests for prompts and AI answers",
    "licence": "MIT",
-   "commit": "fe106340735f72245690793f6125a087002f72d2",
-   "last_commit": "2026-12-15",
-   "review": "metadata-only",
+   "commit": "deffccab8636e1ae0918c2f7391ea86b089b8bd4",
+   "last_commit": "2026-12-16",
+   "review": "files-scanned",
    "status": "under-review",
-   "note": ""
+   "note": "Telemetry is on by default, and one provider can use a locally saved coding-agent login. Needs an isolated setup first"
   },
   {
    "name": "python-pillow/Pillow",
@@ -1016,11 +1016,11 @@
    "type": "Development framework",
    "capability": "Emails in React",
    "licence": "MIT",
-   "commit": "b04d4b899f02db6d207424f3ef5a481471af3876",
-   "last_commit": "2026-12-15",
-   "review": "metadata-only",
-   "status": "under-review",
-   "note": ""
+   "commit": "82a1994c53f3dfc93354eebd55b7028c2d1549ee",
+   "last_commit": "2026-12-16",
+   "review": "files-scanned",
+   "status": "cleared-for-pilot",
+   "note": "Cleared: react-email 6.11.20 for rendering. Preview app not reviewed"
   },
   {
    "name": "RevenueCat/react-native-purchases",
