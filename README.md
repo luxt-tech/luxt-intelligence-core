@@ -33,6 +33,6 @@ python3 -m unittest discover -s tests
 
 ## Status
 
-Version 0.1.0. Registry statuses are our own working notes on a given date. They are not endorsements, security certifications or legal advice. If we have something wrong about your project, please open an issue.
+Version 0.1.1. Registry statuses are our own working notes on a given date. They are not endorsements, security certifications or legal advice. If we have something wrong about your project, please open an issue.
 
 Original work in this repository is under the MIT licence. Listed projects keep their own licences. Names and trademarks belong to their owners, and the LUXT name and logo are not covered by the MIT licence.
